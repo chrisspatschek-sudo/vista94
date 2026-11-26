@@ -15,7 +15,7 @@ A browser-based landscape renderer inspired by the look and feel of mid-90s 3D l
 
 Open `index.html` in a browser with WebGL2 support (any current Chrome, Edge, Firefox or Safari). It works on desktop and on phones.
 
-To host it with **GitHub Pages**: go to *Settings → Pages*, choose *Deploy from a branch*, pick `main` and `/ (root)`. The tool will be available at `https://<your-username>.github.io/<repo-name>/`.
+To host it with **GitHub Pages**: go to *Settings → Pages*, choose *Deploy from a branch*, pick `main` and `/ (root)`. The tool will be available at `https://<your-username>.github.io/<repo-name>/](https://chrisspatschek-sudo.github.io/vista94/`.
 
 ## Features
 
